@@ -40,6 +40,7 @@ Screenshots
 
 
 <img width="1366" height="768" alt="Screenshot 2025-09-09 143502" src="https://github.com/user-attachments/assets/8b91fc32-76c7-49a1-a2c1-e5ff649ec892" />
+<img width="1366" height="768" alt="Screenshot 2025-09-09 173705" src="https://github.com/user-attachments/assets/8255a35a-6b31-482e-a978-8ba7aa311095" />
 
 
 Deployment Process (Summary)
