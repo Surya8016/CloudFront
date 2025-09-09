@@ -3,32 +3,33 @@ Deploying Scalable Static Websites on AWS S3 with CloudFront
 Project Overview
 
 This project demonstrates how to host a static website on AWS using S3 for storage and CloudFront as a Content Delivery Network (CDN). The website is fully serverless, highly available, and globally accessible, providing fast loading times.
-This project demonstrates how to host a static website on AWS using S3 for storage and CloudFront as a Content Delivery Network (CDN). The website is fully serverless, highly available, and globally accessible, providing fast loading times.
+
+
 Features
 
-Fully static website hosting using AWS S3
+#Fully static website hosting using AWS S3
 
-Global content delivery using CloudFront CDN
+#Global content delivery using CloudFront CDN
 
-Custom domain integration (optional)
+#Custom domain integration (optional)
 
-Secure access with HTTPS
+#Secure access with HTTPS
 
-Easy updates by replacing files in S3 bucket
+#Easy updates by replacing files in S3 bucket
 
 Tech Stack
 
-AWS S3 – Object storage for website files
+*AWS S3 – Object storage for website files
 
-AWS CloudFront – Content Delivery Network for caching and global access
+*AWS CloudFront – Content Delivery Network for caching and global access
 
-HTML, CSS, JavaScript – Frontend technologies
+*HTML, CSS – Frontend technologies
 
 Route 53 (optional) – Domain name integration
 
 Steps to Use / Demo
 
-Visit the website: [Insert Your CloudFront URL here]
+Visit the website: [file:///C:/Users/ACER/Downloads/aws_s3_cloudfront_starter/site/index.html]
 
 Explore the static pages and assets served globally
 
@@ -36,9 +37,9 @@ Open in different devices or locations to see fast loading times
 
 Screenshots
 
-(Add your website screenshots here)
 
 
+<img width="1366" height="768" alt="Screenshot 2025-09-09 143502" src="https://github.com/user-attachments/assets/8b91fc32-76c7-49a1-a2c1-e5ff649ec892" />
 
 
 Deployment Process (Summary)
